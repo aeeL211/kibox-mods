@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "mods": [
+    {
+      "id": "boku",
+      "game": "com.pixticle.bokuboku",
+      "versionCode": 1500,
+      "versionName": "1.5",
+      "url": "https://raw.githubusercontent.com/aeeL211/kibox-mods/main/packages/boku-1500.kmod",
+      "size": 327885,
+      "sha256": "d72bd362f9183f6f4a5714e8c1bea1aa70f835b4d7bec94793d58b47f1d9b3c4",
+      "minKiboxVersion": 1000,
+      "notes": ""
+    },
+    {
+      "id": "swl",
+      "game": "com.maxgames.stickwarlegacy",
+      "versionCode": 1100,
+      "versionName": "1.1",
+      "url": "https://raw.githubusercontent.com/aeeL211/kibox-mods/main/packages/swl-1100.kmod",
+      "size": 47600,
+      "sha256": "7097a17e5c4c02dbeaba8dbcb2eb292486824a39c403aac272055ac593a57a8e",
+      "minKiboxVersion": 1000,
+      "notes": ""
+    }
+  ],
+  "components": []
+}
