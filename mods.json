@@ -2,6 +2,17 @@
   "schema": 1,
   "mods": [
     {
+      "id": "bbr2",
+      "game": "com.vectorunit.cobalt.googleplay",
+      "versionCode": 100,
+      "versionName": "1.0",
+      "url": "https://raw.githubusercontent.com/aeeL211/kibox-mods/main/packages/bbr2-100.kmod",
+      "size": 263834,
+      "sha256": "743f61d067649210d370977b721384e291eec58b31ef8fb1e973cde10dcd5722",
+      "minKiboxVersion": 1000,
+      "notes": ""
+    },
+    {
       "id": "boku",
       "game": "com.pixticle.bokuboku",
       "versionCode": 1500,
