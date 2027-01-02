@@ -40,15 +40,16 @@
       "id": "gms",
       "name": "microG (Play Games)",
       "description": "Layanan Google Play pengganti untuk login akun dan Play Games di dalam ruang.",
-      "versionCode": 252432042,
-      "versionName": "0.3.21.252432",
-      "url": "https://raw.githubusercontent.com/aeeL211/kibox-mods/main/packages/gms-252432042.kzip",
-      "size": 22003680,
-      "sha256": "7ecd04bc74d422dd4aa7cb6a26eb576d9e6a4945707ea3671d55ceca57aa7011",
+      "versionCode": 252432044,
+      "versionName": "0.3.22.252432",
+      "url": "https://raw.githubusercontent.com/aeeL211/kibox-mods/main/packages/gms-252432044.kzip",
+      "size": 25250446,
+      "sha256": "4e8c40ea45337c4979b43f02a00d714383f30226066f18f1360f7e8513da109c",
       "minKiboxVersion": 1000,
       "notes": [
         "Login Google lewat microG. Dukungan Play Games microG masih parsial.",
         "Build ini memuat patch Play Games Kibox: profil baru, cloud save (snapshot), leaderboard, dan pemulihan akun.",
+        "Harga item IAP mengikuti region akun Google lewat FakeStore microG; fallback $0.00 bila harga tidak tersedia.",
         "ID dukungan (Support ID) belum tersinkron (microg/GmsCore#3492)."
       ]
     }
