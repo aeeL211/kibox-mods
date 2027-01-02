@@ -7,8 +7,8 @@
       "versionCode": 104,
       "versionName": "1.4",
       "url": "https://raw.githubusercontent.com/aeeL211/kibox-mods/main/packages/bbr2-104.kmod",
-      "size": 38932,
-      "sha256": "d74deb76abdb610a097203c7956620fcd769a4f55e3c140f8098047c34426e4c",
+      "size": 38933,
+      "sha256": "6adef38eab0138db2832ed2dc3c184b11c23bd7eeb56e6948771e02cca99b567",
       "minKiboxVersion": 1000,
       "notes": ""
     },
@@ -18,8 +18,8 @@
       "versionCode": 1600,
       "versionName": "1.6",
       "url": "https://raw.githubusercontent.com/aeeL211/kibox-mods/main/packages/boku-1600.kmod",
-      "size": 295912,
-      "sha256": "9715a0deb3bb73670d1c7bc145ba930fedd063fc22200e1304a7e65d873d7061",
+      "size": 295980,
+      "sha256": "8b432e57b79e8386ebaa89a821bfbf9575ced1816c8af67f86ef25f4dec77e3b",
       "minKiboxVersion": 1000,
       "notes": ""
     },
@@ -29,8 +29,8 @@
       "versionCode": 1200,
       "versionName": "1.2",
       "url": "https://raw.githubusercontent.com/aeeL211/kibox-mods/main/packages/swl-1200.kmod",
-      "size": 15261,
-      "sha256": "4ceea1968bb7e9b15179922d9af42ca3579e23a8c0c2c3316d81df469b2b73d4",
+      "size": 15264,
+      "sha256": "cbb88a245e2d30974748bf20afba3df571554f7650c7451e8b4554e6e78300fd",
       "minKiboxVersion": 1000,
       "notes": ""
     }
