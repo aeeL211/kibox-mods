@@ -4,11 +4,11 @@
     {
       "id": "bbr2",
       "game": "com.vectorunit.cobalt.googleplay",
-      "versionCode": 101,
-      "versionName": "1.1",
-      "url": "https://raw.githubusercontent.com/aeeL211/kibox-mods/main/packages/bbr2-101.kmod",
-      "size": 244252,
-      "sha256": "d26d00e5ccf1688bcf83147d56c6e254097fa4013c5ee6bd17d7f0aecd3220e1",
+      "versionCode": 102,
+      "versionName": "1.2",
+      "url": "https://raw.githubusercontent.com/aeeL211/kibox-mods/main/packages/bbr2-102.kmod",
+      "size": 219076,
+      "sha256": "20919fd89d308af93f8777c547cda98ee0543e2945f80ebdb9e631e24fa9ac0a",
       "minKiboxVersion": 1000,
       "notes": ""
     },
